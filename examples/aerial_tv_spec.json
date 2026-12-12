@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "slug": "aerial_tv_douyin_intro",
+    "title": "Aerial - 国产电视去广告开源桌面（ROD.每日一期）",
+    "speaker": "Breeze-TTS-2-CFG3.5-Seed41-Tempo1.38",
+    "fps": 60
+  },
+  "caption": {
+    "title_suggestion": "家里电视一开机满屏广告？1.4万星开源神器，把国产电视变成 Apple TV！",
+    "description": "受够了国产电视开机广告和满屏推荐流？试试 GitHub 1.4万星开源项目 Aerial：免 Root、不动系统应用、随时可还原，自带 Apple TV 同款玻璃底板和 114 段 4K 航拍屏保，手机扫码就能整理图标！想要安装包和保姆级教程，私信我发你～",
+    "repo_url": "github.com/pengchujin/aerial-tv",
+    "hashtags": "#Aerial #电视去广告 #开源项目 #智能电视 #实用工具"
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "id": "hook_compare",
+      "type": "hook_compare",
+      "chapter": "开头 · 广告电视秒变 Apple TV",
+      "beats": [
+        {
+          "beat": 1,
+          "tts_text": "电视一开机全是广告，找个软件还得翻半天。",
+          "sub_text": "电视一开机全是广告，找软件翻半天",
+          "highlights": ["全是广告"]
+        },
+        {
+          "beat": 2,
+          "tts_text": "教你换个开源桌面，国产电视直接变身 Apple TV。",
+          "sub_text": "换个开源桌面，直接变身 Apple TV",
+          "highlights": ["Apple TV"]
+        },
+        {
+          "beat": 3,
+          "tts_text": "开机干净清爽，再也没那些乱七八糟的弹窗。",
+          "sub_text": "开机干净清爽，告别乱七八糟弹窗",
+          "highlights": ["干净清爽"]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "id": "github_cred",
+      "type": "github_cred",
+      "chapter": "开源 · 1.4万星免 Root",
+      "beats": [
+        {
+          "beat": 1,
+          "tts_text": "项目叫 Aerial，GitHub 上一万四千多星，免费开源。",
+          "sub_text": "Aerial 开源项目，1.4 万星完全免费",
+          "highlights": ["1.4 万星完全免费"]
+        },
+        {
+          "beat": 2,
+          "tts_text": "不用 Root，小米、TCL、创维、索尼都能装。",
+          "sub_text": "不用 Root，小米 TCL 创维索尼都能装",
+          "highlights": ["不用 Root"]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "id": "aerial_highlight",
+      "type": "aerial_highlight",
+      "chapter": "屏保 · 114 段 4K 航拍大片",
+      "beats": [
+        {
+          "beat": 1,
+          "tts_text": "内置一百一十四段 4K 航拍屏保，放客厅像挂了幅画。",
+          "sub_text": "内置 114 段 4K 航拍屏保",
+          "highlights": ["114 段 4K 航拍屏保"]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "id": "live_tv_demo",
+      "type": "live_tv_demo",
+      "chapter": "演示 · 毛玻璃底板与极简控制中心",
+      "beats": [
+        {
+          "beat": 1,
+          "tts_text": "常用软件全在底部毛玻璃底板上，切起来丝滑顺手。",
+          "sub_text": "常用软件放毛玻璃底板，丝滑顺手",
+          "highlights": ["毛玻璃底板"]
+        },
+        {
+          "beat": 2,
+          "tts_text": "右上角还能呼出极简控制中心，切信号源、调音量一步到位。",
+          "sub_text": "极简控制中心，切信号源一步到位",
+          "highlights": ["极简控制中心"]
+        },
+        {
+          "beat": 3,
+          "tts_text": "零广告零付费，连开机都能自动进这个干净桌面。",
+          "sub_text": "零广告零付费，开机自动进入",
+          "highlights": ["零广告零付费"]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "id": "phone_sync_demo",
+      "type": "phone_sync_demo",
+      "chapter": "演示 · 手机扫码拖动实时同步",
+      "beats": [
+        {
+          "beat": 1,
+          "tts_text": "懒得用遥控器整理？直接手机扫电视二维码。",
+          "sub_text": "懒得用遥控器？手机扫码整理",
+          "highlights": ["手机扫码整理"]
+        },
+        {
+          "beat": 2,
+          "tts_text": "手机拖动排序、设游戏机入口，电视画面实时跟着变。",
+          "sub_text": "手机拖动排序，电视实时同步",
+          "highlights": ["电视实时同步"]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "id": "easy_install",
+      "type": "easy_install",
+      "chapter": "安装 · U盘直插或 AI 一句话帮装",
+      "beats": [
+        {
+          "beat": 1,
+          "tts_text": "安装也超简单，U 盘直接插电视就能装。",
+          "sub_text": "安装超简单，U 盘直插电视就能装",
+          "highlights": ["U 盘直插电视"]
+        },
+        {
+          "beat": 2,
+          "tts_text": "也能把这句话发给 AI 助手，帮你一键自动装好。",
+          "sub_text": "把这句话发给 AI，一键自动装好",
+          "highlights": ["一键自动装好"]
+        },
+        {
+          "beat": 3,
+          "tts_text": "不满意随时一键还原原桌面，零风险放心试。",
+          "sub_text": "不满意随时还原，零风险放心试",
+          "highlights": ["随时还原"]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "id": "dm_and_outro",
+      "type": "dm_and_outro",
+      "chapter": "结尾 · 私信获取与每日一期",
+      "beats": [
+        {
+          "beat": 1,
+          "tts_text": "想要安装包和保姆级教程，私信我发你。",
+          "sub_text": "安装包和教程，私信我发你",
+          "highlights": ["私信我发你"]
+        },
+        {
+          "beat": 2,
+          "tts_text": "关注我，每天一期实用开源神器。",
+          "sub_text": "关注我，每天一期实用神器",
+          "highlights": ["关注我"]
+        }
+      ]
+    }
+  ]
+}
